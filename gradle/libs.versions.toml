@@ -3,6 +3,6 @@ gradle-semantic-release-version = { module = "to.wetransform:gradle-semantic-rel
 spotless-plugin-gradle = { module = "com.diffplug.spotless:spotless-plugin-gradle", version = "8.12.0" }
 ec4j-core = { module = "org.ec4j.core:ec4j-core", version = "1.2.0" }
 gradle-docker-plugin = { module = "com.bmuschko:gradle-docker-plugin", version = "10.0.0" }
-grgit-gradle = { module = "org.ajoberstar.grgit:grgit-gradle", version = "5.3.3" }
+grgit-gradle = { module = "org.ajoberstar.grgit:grgit-gradle", version = "5.3.4" }
 # shadow-gradle-plugin = { module = "com.gradleup.shadow:shadow-gradle-plugin", version = "8.3.6" }
 jtoml = { module = "io.github.wasabithumb:jtoml", version = "1.8.3" }
